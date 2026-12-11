@@ -1,0 +1,25 @@
+Modo normal. Vehículos: 5. Plazas: 3.
+V-1 solicita una plaza.
+V-2 solicita una plaza.
+V-5 solicita una plaza.
+V-1 empieza a recargar. Ocupación: 1.
+V-2 empieza a recargar. Ocupación: 2.
+V-3 solicita una plaza.
+V-4 solicita una plaza.
+V-5 empieza a recargar. Ocupación: 3.
+V-5 completa la recarga.
+V-5 libera su plaza. Ocupación: 2.
+V-3 empieza a recargar. Ocupación: 3.
+V-1 completa la recarga.
+V-1 libera su plaza. Ocupación: 2.
+V-4 empieza a recargar. Ocupación: 3.
+V-2 completa la recarga.
+V-2 libera su plaza. Ocupación: 2.
+V-4 completa la recarga.
+V-4 libera su plaza. Ocupación: 1.
+V-3 completa la recarga.
+V-3 libera su plaza. Ocupación: 0.
+--- Resumen final ---
+COMPLETADOS=5 CANCELADOS=0
+PERMISOS_DISPONIBLES=3 de 3
+OCUPACION_FINAL=0 MAXIMO=3

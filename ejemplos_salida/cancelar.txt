@@ -1,0 +1,32 @@
+Modo cancelar. Vehículos: 5. Plazas: 3.
+V-2 solicita una plaza.
+V-2 empieza a recargar. Ocupación: 1.
+V-3 solicita una plaza.
+V-3 empieza a recargar. Ocupación: 2.
+V-1 solicita una plaza.
+V-1 empieza a recargar. Ocupación: 3.
+Main observa a V-1 en TIMED_WAITING.
+Main observa a V-2 en TIMED_WAITING.
+Main observa a V-3 en TIMED_WAITING.
+V-4 solicita una plaza.
+V-5 solicita una plaza.
+Main observa a V-4 en WAITING.
+Main observa a V-5 en WAITING.
+Main solicita cancelar a V-4.
+V-4 atiende la cancelación y termina.
+Main observa a V-5 en WAITING.
+Main observa a V-1 en TIMED_WAITING.
+Main solicita cancelar a V-1.
+V-1 libera su plaza. Ocupación: 2.
+V-1 atiende la cancelación y termina.
+V-5 empieza a recargar. Ocupación: 3.
+V-5 completa la recarga.
+V-5 libera su plaza. Ocupación: 2.
+V-2 completa la recarga.
+V-2 libera su plaza. Ocupación: 1.
+V-3 completa la recarga.
+V-3 libera su plaza. Ocupación: 0.
+--- Resumen final ---
+COMPLETADOS=3 CANCELADOS=2
+PERMISOS_DISPONIBLES=3 de 3
+OCUPACION_FINAL=0 MAXIMO=3

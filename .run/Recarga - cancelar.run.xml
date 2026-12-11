@@ -1,0 +1,10 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Recarga - cancelar" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="es.marianasanz.psep.ut2.recarga.AppRecarga" />
+    <module name="UT2_A4_Estacion_Recarga_AL" />
+    <option name="PROGRAM_PARAMETERS" value="cancelar" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>
