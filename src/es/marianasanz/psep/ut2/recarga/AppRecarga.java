@@ -57,12 +57,16 @@ public class AppRecarga {
 
     private static void iniciarTodos(Thread[] hilos) {
         // TODO 4. Arranca todos los hilos en el modo normal.
-        throw new UnsupportedOperationException("TODO 4");
+        for (Thread hilo : hilos) {
+            hilo.start();
+        }
     }
 
     private static void esperarATodos(Thread[] hilos) throws InterruptedException {
         // TODO 4. Espera a que terminen todos los hilos.
-        throw new UnsupportedOperationException("TODO 4");
+        for (Thread hilo : hilos) {
+            hilo.join();
+        }
     }
 
     private static void mostrarResumen(Vehiculo[] vehiculos, EstacionRecarga estacion) {
