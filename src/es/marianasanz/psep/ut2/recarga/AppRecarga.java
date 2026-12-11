@@ -47,7 +47,12 @@ public class AppRecarga {
 
     private static Thread[] crearHilos(Vehiculo[] vehiculos) {
         // TODO 4. Crea un hilo por vehículo y guarda todos los hilos.
-        throw new UnsupportedOperationException("TODO 4");
+        Thread[] hilos = new Thread[vehiculos.length];
+
+        for (int i = 0; i < vehiculos.length; i++) {
+            hilos[i] = new Thread(vehiculos[i], vehiculos[i].getNombre());
+        }
+        return hilos;
     }
 
     private static void iniciarTodos(Thread[] hilos) {
