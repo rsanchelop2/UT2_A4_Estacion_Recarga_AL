@@ -1,5 +1,7 @@
 package es.marianasanz.psep.ut2.recarga;
 
+import java.sql.SQLOutput;
+
 public class Vehiculo implements Runnable {
     private final String nombre;
     private final EstacionRecarga estacion;
@@ -17,7 +19,14 @@ public class Vehiculo implements Runnable {
     public void run() {
         // TODO 3. Pide la recarga y guarda el resultado.
         // La respuesta a una interrupción se evalúa en la ampliación 1.
-        throw new UnsupportedOperationException("TODO 3");
+        try {
+            estacion.recargar(nombre, duracionMs);
+            completado = true;
+        } catch (InterruptedException e) {
+            completado = true;
+            Thread.currentThread().interrupt();
+            System.out.println("Recarga interrumpida del vehiculo: " + nombre);
+        }
     }
 
     public String getNombre() {

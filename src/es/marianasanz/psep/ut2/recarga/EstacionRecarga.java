@@ -12,12 +12,24 @@ public class EstacionRecarga {
             throw new IllegalArgumentException("La capacidad debe ser positiva.");
         }
         // TODO 1. Inicializa el semáforo común.
-        throw new UnsupportedOperationException("TODO 1");
+        permisos = new Semaphore(capacidad);
     }
 
     public void recargar(String nombre, long duracionMs) throws InterruptedException {
         // TODO 2. Solicitud, recarga y devolución del permiso.
-        throw new UnsupportedOperationException("TODO 2");
+        System.out.println("El vehiculo " + nombre + " esta esperando");
+
+        permisos.acquire();
+        try {
+            registrarEntrada(nombre);
+            try {
+                Thread.sleep(duracionMs);
+            } finally {
+                registrarEntrada(nombre);
+            }
+        } finally {
+            permisos.release();
+        }
     }
 
     private void registrarEntrada(String nombre) {
