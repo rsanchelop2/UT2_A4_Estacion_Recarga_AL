@@ -17,29 +17,31 @@ public class EstacionRecarga {
 
     public void recargar(String nombre, long duracionMs) throws InterruptedException {
         // TODO 2. Solicitud, recarga y devolución del permiso.
-        System.out.println("El vehiculo " + nombre + " esta esperando");
+        System.out.println(nombre + " solicita una plaza.");
 
         permisos.acquire();
         try {
             registrarEntrada(nombre);
             try {
                 Thread.sleep(duracionMs);
+                System.out.printf("%s completa la recarga.%n", nombre);
             } finally {
-                registrarEntrada(nombre);
+                registrarSalida(nombre);
             }
         } finally {
             permisos.release();
         }
     }
 
-    private void registrarEntrada(String nombre) {
-        // TODO 6. Amplía el registro con los datos de ocupación.
-        System.out.printf("%s empieza a recargar.%n", nombre);
+    private synchronized void registrarEntrada(String nombre) {
+        recargando++;
+        maximo = Math.max(maximo, recargando);
+        System.out.printf("%s empieza a recargar. Ocupación: %d.%n", nombre, recargando);
     }
 
-    private void registrarSalida(String nombre) {
-        // TODO 6. Actualiza la ocupación cuando un vehículo sale.
-        System.out.printf("%s libera su plaza.%n", nombre);
+    private synchronized void registrarSalida(String nombre) {
+        recargando--;
+        System.out.printf("%s libera su plaza. Ocupación: %d.%n", nombre, recargando);
     }
 
     public int getPermisosDisponibles() {

@@ -85,6 +85,7 @@ public class AppRecarga {
         System.out.printf("COMPLETADOS=%d CANCELADOS=%d%n", completados, cancelados);
         System.out.printf("PERMISOS_DISPONIBLES=%d de %d%n",
                 estacion.getPermisosDisponibles(), CAPACIDAD);
-        // TODO 6. Muestra aquí la ocupación final y la máxima.
+        System.out.printf("OCUPACION_FINAL=%d MAXIMO=%d%n",
+                estacion.getRecargando(), estacion.getMaximo());
     }
 }

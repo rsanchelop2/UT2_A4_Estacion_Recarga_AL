@@ -31,7 +31,7 @@ final class EscenarioCancelacion {
     private static void cancelar(Thread hilo) {
         System.out.printf("Main solicita cancelar a %s.%n", hilo.getName());
         // TODO 5. Solicita la interrupción del hilo recibido.
-        throw new UnsupportedOperationException("TODO 5");
+        hilo.interrupt();
     }
 
     private static void esperarEstado(Thread hilo, Thread.State esperado)
